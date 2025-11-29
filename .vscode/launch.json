@@ -14,6 +14,8 @@
         }
     ],
     "configurations": [
+        http://127.0.0.1:5080/cgi-bin/terminal?size=6
+
         {
             "name": "BackEnd",
             "type": "coreclr",
